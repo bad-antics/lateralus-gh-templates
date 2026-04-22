@@ -1,0 +1,15 @@
+// lateralus-gh-templates/main.ltl
+//
+// Repo / issue / PR templates starter for Lateralus projects.
+//
+// This is an early skeleton — contribution is welcome! See the
+// README for build instructions.
+
+import std::io
+import std::fmt
+
+pub fn main(args: [str]) -> Int {
+    io::println("lateralus-gh-templates v0.1.0")
+    io::println("Repo / issue / PR templates starter for Lateralus projects.")
+    0
+}
